@@ -1,0 +1,64 @@
+/* Estilo para que el logo se vea circular y con un borde fino en la nav bar*/
+.navbar-brand img {
+    border-radius: 50%; /* Lo hace redondito */
+    border: 2px solid #aed581; /* Un borde verde clarito */
+    transition: transform 0.3s ease; /* Para que se mueva suave */
+}
+
+/* Efecto divertido: cuando pasas el mouse por el nombre, el logo crece un poquito */
+.navbar-brand:hover img {
+    transform: scale(1.2) rotate(10deg); /* Se agranda y gira un pelín */
+}
+
+/* Código para controlar los colres de la nav bar */
+.mi-nav-personalizada {
+    background-color: #2e7d32 !important; /* Un verde bosque natural */
+    /* Si prefieres un tono terracota, usa: #d84315 */
+    
+    border-bottom: 3px solid #81c784; /* Una línea delgada verde claro abajo */
+    padding: 10px 0; /* Le damos un poco más de aire arriba y abajo */
+}
+/* Para que el nombre de la tienda resalte más */
+.navbar-brand {
+    font-size: 1.5rem;
+    color: #ffffff !important;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+}/* Cierre del código de personalización de la navbar */
+
+/* Código de personalización del párrafo de bienvenida <p> */
+.jumbotron-suculenta {
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('img/imgParrafo.jpg');
+    background-size: cover;
+    background-position: center;
+    color: white; /* Para que el texto se lea sobre la foto */
+    border-radius: 0 !important; /* Para que ocupe todo el ancho sin bordes redondeados */
+}
+
+.jumbotron-suculenta h1 {
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+}
+/* Cierre del código del párrafo de bienvenida */
+
+/* Código para estilo del footer */
+footer {
+    background-color: #1b1b1b !important; /* Un negro casi puro para que resalte el verde */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+footer h5 {
+    letter-spacing: 1px;
+    font-weight: 700;
+}
+
+footer a:hover {
+    color: #aed581 !important; /* El verde clarito que ya usamos antes */
+    transition: 0.3s;
+}/* Cierre del código del estilo del footer */
+
+
+body {
+    background: linear-gradient(rgba(255, 255, 255, 0.15), rgba(255, 255, 255, 0.9)), 
+                url('img/fondo.jpg');
+    background-size: cover;
+    background-attachment: fixed;
+}
