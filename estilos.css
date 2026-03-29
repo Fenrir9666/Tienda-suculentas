@@ -5,9 +5,9 @@
     transition: transform 0.3s ease; /* Para que se mueva suave */
 }
 
-/* Efecto divertido: cuando pasas el mouse por el nombre, el logo crece un poquito */
+/* Efecto cuando se pase el mouse por el nombre, el logo crece un poco */
 .navbar-brand:hover img {
-    transform: scale(1.2) rotate(10deg); /* Se agranda y gira un pelín */
+    transform: scale(1.2) rotate(10deg); /* Se agranda y gira */
 }
 
 /* Código para controlar los colres de la nav bar */
@@ -55,10 +55,11 @@ footer a:hover {
     transition: 0.3s;
 }/* Cierre del código del estilo del footer */
 
-
+/* Còdigo para insertar una imagen de fondo en la pàgina */
 body {
     background: linear-gradient(rgba(255, 255, 255, 0.15), rgba(255, 255, 255, 0.9)), 
                 url('img/fondo.jpg');
     background-size: cover;
     background-attachment: fixed;
 }
+/*cierre del còdigo para insertar una imagen de fondo en la pàgina */

@@ -5,7 +5,7 @@
     visible para el usuario -->
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Bootstrap demo</title>
+    <title>Ilaló Suculentas</title>
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
  <!-- código para efecto en la imagen del logo anclado a estilos.css --> 
 <link rel="stylesheet" href="estilos.css">
@@ -13,7 +13,7 @@
 </head>
   <body>  <!-- parte del código donde va todo lo visible para el usuario -->
 
-      <!-- código para la creación de la navbar -->
+      <!-- código para la creación de la navbar envuelto en la etiqueta <header> -->
    <header class="sticky-top shadow-sm">
       <nav class="navbar navbar-expand-lg navbar-dark mi-nav-personalizada">
   <div class="container-fluid">
@@ -31,6 +31,8 @@
       <!-- código para etiqueta <ul> para la creación de una lista en la navbar -->
       <ul class="navbar-nav">
         <li class="nav-item">
+        <!-- etiqueta <a> su función principal es crear hipervínculos o enlaces. 
+         Es lo que permite que el usuario salte de un lugar a otro con un clic -->
           <a class="nav-link" href="#catalogo">Catálogo</a>
         </li>
         <li class="nav-item">
@@ -45,7 +47,7 @@
     </div>
   </div>
 </nav>  <!-- cierre de la navbar -->
-</header> 
+</header> <!-- cierre del header -->
 
 
     <!-- contenedor para centrar el contenido y darle márgenes automáticos -->
@@ -55,10 +57,16 @@
 <!-- Código para el mensaje de bienvenida a la página, asiendo uso de la etiqueta <section> -->
 <section id="inicio" class="p-5 mb-4 bg-light rounded-3 jumbotron-suculenta">
   <div class="container-fluid py-5 text-center">
+
+    <!-- código para la etiqueta <h1> para la jeraquía y orden de la página -->
     <h1 class="display-5 fw-bold">Naturaleza en tu Hogar</h1>
+<!-- cierre del código para la etiqueta <h1> para la jeraquía y orden de la página -->
+
+    <!-- código para crear párrafos usando la etiqueta <p> -->
     <p class="col-md-8 fs-4 mx-auto">
       "Las suculentas son pequeñas obras de arte que nos enseñan a ser pacientes y fuertes."
     </p>
+    <!-- cierre del código para crear párrafos usando la etiqueta <p> -->
     <button class="btn btn-success btn-lg" type="button">Ver Catálogo</button>
   </div>
 </section><!--cierre del código para el mensaje de bienvenida a la página -->
