@@ -1,65 +1,346 @@
-/* Estilo para que el logo se vea circular y con un borde fino en la nav bar*/
-.navbar-brand img {
-    border-radius: 50%; /* Lo hace redondito */
-    border: 2px solid #aed581; /* Un borde verde clarito */
-    transition: transform 0.3s ease; /* Para que se mueva suave */
+
+/*! FUENTES Y VARIABLES (COLORES) */
+
+
+:root {
+  --verde-principal: #2e7d32;
+  --verde-secundario: #81c784;
+  --verde-oscuro: #1b5e20;
+  --crema: #f7f5ef;
+  --gris-texto: #444;
+  --blanco: #ffffff;
 }
 
-/* Efecto cuando se pase el mouse por el nombre, el logo crece un poco */
-.navbar-brand:hover img {
-    transform: scale(1.2) rotate(10deg); /* Se agranda y gira */
+/* Fondo general limpio y elegante */
+body {
+  background: linear-gradient(rgba(255, 255, 255, 0.15), rgba(255, 255, 255, 0.9)),
+              url("img/fondo.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  font-family: "Poppins", sans-serif;
 }
 
-/* Código para controlar los colres de la nav bar */
+
+/* ! NAVBAR */
+
+
 .mi-nav-personalizada {
-    background-color: #2e7d32 !important; /* Un verde bosque natural */
-    /* Si prefieres un tono terracota, usa: #d84315 */
-    
-    border-bottom: 3px solid #81c784; /* Una línea delgada verde claro abajo */
-    padding: 10px 0; /* Le damos un poco más de aire arriba y abajo */
+  background: linear-gradient(90deg, var(--verde-oscuro), var(--verde-principal)) !important;
+  padding: 12px 0;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.15);
 }
-/* Para que el nombre de la tienda resalte más */
-.navbar-brand {
-    font-size: 1.5rem;
-    color: #ffffff !important;
-    text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
-}/* Cierre del código de personalización de la navbar */
 
-/* Código de personalización del párrafo de bienvenida <p> */
+/* Logo redondo */
+.navbar-brand img {
+  border-radius: 50%;
+  border: 2px solid var(--verde-secundario);
+  transition: transform 0.3s ease;
+}
+
+/* Hover del logo */
+/* ? Permite que el logo tenga una pequeña animación */
+.navbar-brand:hover img {
+  transform: scale(1.15) rotate(8deg);
+}
+
+/* Texto del logo */
+.navbar-brand {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: var(--blanco) !important;
+}
+
+/* Links del navbar */
+.navbar .nav-link {
+  color: rgba(255, 255, 255, 0.85) !important;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.navbar .nav-link:hover {
+  color: var(--verde-secundario) !important;
+}
+
+/* Link activo */
+.navbar .nav-link.active {
+  color: var(--blanco) !important;
+  font-weight: 700;
+  border-bottom: 2px solid var(--verde-secundario);
+}
+
+
+/* ! HERO / JUMBOTRON */
+
+/* ? es la sección que da la bienvenida a la página principal */
 .jumbotron-suculenta {
-    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('img/imgParrafo.jpg');
-    background-size: cover;
-    background-position: center;
-    color: white; /* Para que el texto se lea sobre la foto */
-    border-radius: 0 !important; /* Para que ocupe todo el ancho sin bordes redondeados */
+  background-image: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+    url('img/imgParrafo.jpg');
+  background-size: cover;
+  background-position: center;
+  color: white;
+  border-radius: 0 !important;
+  padding: 90px 20px;
 }
 
 .jumbotron-suculenta h1 {
-    text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+  font-weight: 800;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.6);
 }
-/* Cierre del código del párrafo de bienvenida */
 
-/* Código para estilo del footer */
+.jumbotron-suculenta p {
+  text-shadow: 1px 1px 6px rgba(0,0,0,0.5);
+  font-size: 1.2rem;
+}
+
+/* Botones del hero */
+.jumbotron-suculenta .btn-success {
+  background-color: var(--verde-principal);
+  border: none;
+  padding: 12px 30px;
+  font-weight: bold;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.jumbotron-suculenta .btn-success:hover {
+  background-color: var(--verde-oscuro);
+  transform: translateY(-2px);
+}
+
+/* !CARRUSEL - Estilos del contenedor principal del deslizador */
+
+#carouselSuculentas {
+  /* Limita el ancho del carrusel a 900 píxeles */
+  max-width: 900px;
+  /* Centra el carrusel horizontalmente en la página */
+  margin: 0 auto;
+  /* Redondea las esquinas del carrusel con un radio de 18px */
+  border-radius: 18px;
+  /* Corta cualquier contenido (como las fotos) que sobresalga de las esquinas redondeadas */
+  overflow: hidden;
+  /* Elimina cualquier borde que pudiera tener por defecto */
+  border: none;
+}
+
+/* Estilos para las imágenes dentro del carrusel */
+.carrusel-img {
+  /* Define una altura fija de 420px para todas las imágenes */
+  height: 420px;
+  /* Ajusta la imagen para que llene el contenedor sin deformarse (recorta los lados si es necesario) */
+  object-fit: cover;
+}
+
+/* Fondo del caption - La caja que contiene el texto sobre la imagen */
+.fondo-caption {
+  /* Fondo negro con 45% de transparencia para mejorar la lectura del texto */
+  background: rgba(0, 0, 0, 0.45) !important;
+  /* Redondea las esquinas de esta caja de texto */
+  border-radius: 14px;
+  /* Añade un espacio de 15px entre el texto y los bordes de la caja */
+  padding: 15px;
+}
+
+/* Texto del caption - Títulos (h5) y párrafos (p) */
+.carousel-caption h5,
+.carousel-caption p {
+  /* Fuerza el color del texto a blanco */
+  color: white !important;
+  /* Grosor de la fuente en un nivel intermedio/negrita */
+  font-weight: 600;
+  /* Añade una sombra oscura tras las letras para que resalten más */
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
+}
+
+/* Flechas del carrusel - Iconos de navegación "Anterior" y "Siguiente" */
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  /* Fondo circular negro semitransparente para las flechas */
+  background-color: rgba(0, 0, 0, 0.4);
+  /* Hace que el fondo sea un círculo perfecto */
+  border-radius: 50%;
+  /* Espaciado interno para darle tamaño al círculo */
+  padding: 18px;
+  /* Ajusta el tamaño de la flecha blanca dentro de su fondo */
+  background-size: 50%;
+}
+
+/* Indicadores - Las pequeñas barras en la parte inferior */
+.carousel-indicators [data-bs-target] {
+  /* Color de fondo blanco para las barritas */
+  background-color: white;
+  /* Las hace un poco transparentes cuando no están seleccionadas */
+  opacity: 0.7;
+}
+
+/* Indicador activo - La barra de la imagen que se está viendo */
+.carousel-indicators .active {
+  /* Hace que la barrita sea totalmente sólida (sin transparencia) */
+  opacity: 1;
+}
+
+
+/* ! TARJETAS DEL CATÁLOGO - Diseño de los productos en venta */
+
+
+.card {
+  /* Quita el borde gris que traen las tarjetas por defecto */
+  border: none;
+  /* Redondea las esquinas de la tarjeta con un radio de 18px */
+  border-radius: 18px;
+  /* Asegura que la imagen o contenido no se salga de las esquinas redondeadas */
+  overflow: hidden;
+  /* Define que cualquier cambio (como el movimiento al pasar el ratón) dure 0.3 segundos */
+  transition: 0.3s;
+}
+
+/* Efecto al pasar el ratón sobre la tarjeta */
+.card:hover {
+  /* Desplaza la tarjeta 6 píxeles hacia arriba para dar sensación de levitación */
+  transform: translateY(-6px);
+  /* Añade una sombra difuminada para darle profundidad (efecto 3D) */
+  box-shadow: 0 12px 25px rgba(0,0,0,0.12);
+}
+
+/* Imagen superior de la tarjeta */
+.card-img-top {
+  /* Define una altura fija de 260px para que todas las tarjetas midan lo mismo */
+  height: 260px;
+  /* Ajusta la imagen para que se vea completa sin recortarse, manteniendo su proporción */
+  object-fit: contain;
+  /* Fondo blanco para que las macetas o plantas resalten limpiamente */
+  background-color: white;
+  /* Espacio de 10px entre la imagen y el borde de la tarjeta */
+  padding: 10px;
+}
+
+/* Títulos de los productos */
+.card-title {
+  /* Letra en negrita (700) */
+  font-weight: 700;
+  /* Color de texto usando la variable de verde oscuro que definiste */
+  color: var(--verde-oscuro);
+}
+
+/* Estilo del Precio */
+.card-body .fw-bold {
+  /* Aumenta el tamaño del precio a 1.2rem para que destaque */
+  font-size: 1.2rem;
+}
+
+/* Botón de pedir/comprar */
+.card-body .btn-success {
+  /* Redondea las esquinas del botón */
+  border-radius: 12px;
+  /* Texto en negrita nivel 600 */
+  font-weight: 600;
+  /* Aumenta el tamaño del botón con un espaciado interno de 10px */
+  padding: 10px;
+}
+
+
+/* ! INPUT BUSCADOR - Estilos para la barra de búsqueda */
+
+
+.input-group {
+  /* Redondea las esquinas de todo el grupo (input + botón) */
+  border-radius: 14px;
+  /* Asegura que el contenido interno no se salga de las esquinas redondeadas */
+  overflow: hidden;
+}
+
+.input-group input {
+  /* Añade espacio interno para que el texto no esté pegado a los bordes */
+  padding: 12px;
+  /* Define un tamaño de letra estándar (16px aproximadamente) */
+  font-size: 1rem;
+}
+
+
+/* !MAPA - Estilos para el mapa de Google Maps o similar */
+
+
+.contenedor-mapa {
+  /* Corta el mapa para que respete el redondeo de las esquinas */
+  overflow: hidden;
+  /* Redondea las esquinas del contenedor del mapa */
+  border-radius: 18px;
+  /* Añade un borde fino de color verde con mucha transparencia (30%) */
+  border: 2px solid rgba(46, 125, 50, 0.3);
+  /* Elimina espacios extra debajo del mapa para un ajuste perfecto */
+  line-height: 0;
+}
+
+.contenedor-mapa iframe {
+  /* Le da un toque estético quitando un poco de color (20% gris) y subiendo el contraste */
+  filter: grayscale(20%) contrast(110%);
+  /* Hace que el cambio de filtros sea suave al pasar el ratón */
+  transition: 0.3s;
+}
+
+/* Efecto al pasar el ratón sobre el mapa */
+.contenedor-mapa:hover iframe {
+  /* Devuelve el mapa a sus colores originales (0% gris) */
+  filter: grayscale(0%) contrast(100%);
+}
+
+
+/* ! BOTÓN FLOTANTE WHATSAPP - El círculo verde que suele estar abajo a la derecha */
+
+
+a.btn.position-fixed {
+  /* Define el ancho del botón */
+  width: 60px;
+  /* Define el alto del botón (igual al ancho para que sea un círculo) */
+  height: 60px;
+  /* Ajusta el tamaño del icono de WhatsApp dentro del botón */
+  font-size: 1.4rem;
+  /* Usa Flexbox para centrar el icono perfectamente */
+  display: flex;
+  /* Centrado vertical del icono */
+  align-items: center;
+  /* Centrado horizontal del icono */
+  justify-content: center;
+  /* Hace que el botón sea un círculo perfecto */
+  border-radius: 50%;
+  /* Suaviza la animación de aumento de tamaño */
+  transition: 0.3s;
+}
+
+/* Efecto al pasar el ratón sobre el botón de WhatsApp */
+a.btn.position-fixed:hover {
+  /* Hace que el botón crezca un 10% al poner el cursor encima */
+  transform: scale(1.1);
+}
+
+
+/* ! FOOTER - Estilos para el pie de página */
+
+
 footer {
-    background-color: #1b1b1b !important; /* Un negro casi puro para que resalte el verde */
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  /* Color de fondo negro casi puro para el pie de página */
+  background-color: #121212 !important;
+  /* Color de texto blanco */
+  color: white;
 }
 
 footer h5 {
-    letter-spacing: 1px;
-    font-weight: 700;
+  /* Separa un poco las letras de los títulos para que se vea más moderno */
+  letter-spacing: 1px;
+  /* Letra muy gruesa para los títulos del footer */
+  font-weight: 800;
 }
 
+/* Enlaces dentro del footer */
+footer a {
+  /* Color blanco con un 80% de opacidad para que no brille tanto como los títulos */
+  color: rgba(255,255,255,0.8);
+}
+
+/* Efecto al pasar el ratón sobre los enlaces del footer */
 footer a:hover {
-    color: #aed581 !important; /* El verde clarito que ya usamos antes */
-    transition: 0.3s;
-}/* Cierre del código del estilo del footer */
-
-/* Còdigo para insertar una imagen de fondo en la pàgina */
-body {
-    background: linear-gradient(rgba(255, 255, 255, 0.15), rgba(255, 255, 255, 0.9)), 
-                url('img/fondo.jpg');
-    background-size: cover;
-    background-attachment: fixed;
+  /* Cambia el color al verde secundario de tu marca */
+  color: var(--verde-secundario) !important;
+  /* Hace que el cambio de color sea suave en 0.3 segundos */
+  transition: 0.3s;
 }
-/*cierre del còdigo para insertar una imagen de fondo en la pàgina */

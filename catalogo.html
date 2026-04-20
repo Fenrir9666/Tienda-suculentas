@@ -1,0 +1,510 @@
+<!doctype html>
+<html lang="es"> 
+
+<head>
+  <meta charset="utf-8"> 
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Hace que la página sea responsive y se adapte a móviles -->
+
+  <meta name="description" content="Catálogo completo de suculentas y cactus disponibles en Ilaló Suculentas.">
+  <!-- Descripción de la página para motores de búsqueda (SEO) -->
+
+  <title>Catálogo - Ilaló Suculentas</title> <!-- Título que aparece en la pestaña del navegador -->
+
+  <link rel="icon" href="img/logoSucu.png" type="image/png">
+  <!-- Icono que aparece en la pestaña del navegador -->
+
+  <!-- Bootstrap CSS: Framework que facilita el diseño y estructura responsive -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Bootstrap Icons: Librería de íconos -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <!-- Archivo CSS propio del proyecto -->
+  <link rel="stylesheet" href="estilos.css">
+
+  <!-- Fuente Poppins importada desde Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+  <!-- HEADER: contiene el menú de navegación -->
+  <header class="sticky-top shadow-sm">
+    <!-- sticky-top hace que el menú se quede fijo arriba al hacer scroll -->
+    <nav class="navbar navbar-expand-lg navbar-dark mi-nav-personalizada">
+      <div class="container-fluid">
+
+        <!-- Logo + nombre del sitio -->
+        <a class="navbar-brand d-flex align-items-center" href="index.html">
+          <img src="img/logoSucu.png" alt="Logo" width="30" height="30" class="d-inline-block align-text-top me-2">
+          Ilaló Suculentas
+        </a>
+
+        <!-- Botón hamburguesa (se muestra en pantallas pequeñas) -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Contenedor del menú colapsable -->
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <!-- ms-auto alinea el menú a la derecha -->
+            <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+
+            <!-- "active" marca la página actual -->
+            <li class="nav-item"><a class="nav-link active" href="catalogo.html">Catálogo</a></li>
+
+            <li class="nav-item"><a class="nav-link" href="cuidados.html">Cuidados</a></li>
+            <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+            <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- !SECCIÓN PRINCIPAL DEL CATÁLOGO -->
+  <section class="container my-5">
+    <h1 class="text-center mb-4">Catálogo Completo 🌵</h1>
+
+    <!-- Texto descriptivo de introducción -->
+    <p class="lead text-center col-md-8 mx-auto">
+      Aquí encontrarás nuestras suculentas y cactus disponibles.
+      Si deseas una planta, escríbenos directamente por WhatsApp.
+    </p>
+
+    <!--! BUSCADOR DE PLANTAS -->
+    <div class="container my-4">
+      <div class="row justify-content-center">
+        <div class="col-md-6">
+          <div class="input-group mb-3 shadow-sm">
+
+            <!-- Ícono del buscador -->
+            <span class="input-group-text bg-success text-white border-0">
+              <i class="bi bi-search"></i>
+            </span>
+
+            <!-- Input que se usará con JavaScript para filtrar plantas -->
+            <input type="text" id="buscador" class="form-control border-0" placeholder="Busca tu suculenta favorita...">
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ! CONTENEDOR DONDE ESTÁN TODAS LAS TARJETAS DE PLANTAS -->
+    <div class="row mt-5" id="contenedor-plantas">
+
+      <!-- TARJETA DE PLANTA 1 -->
+      <div class="col-md-4 mb-4 tarjeta-planta">
+        <div class="card h-100 shadow-sm">
+          <!-- Imagen de la planta -->
+          <img src="img/elegans.jpg" class="card-img-top" alt="Echeveria Elegans">
+
+          <div class="card-body text-center">
+            <h5 class="card-title">Echeveria Elegans</h5>
+            <p class="card-text">Suculenta en forma de roseta, ideal para decoración.</p>
+
+            <!-- Precio -->
+            <p class="fw-bold text-success">$3.00</p>
+
+            <!-- Características adicionales -->
+            <p class="small text-muted">Luz: Alta ☀️ | Riego: Bajo 💧</p>
+
+            <!-- Botón de WhatsApp con atributos data-* para usarlos en JavaScript -->
+            <a href="#" class="btn btn-success w-100 btn-whatsapp"
+              data-nombre="Echeveria Elegans"
+              data-precio="$3.00">
+              Pedir por WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- TARJETA DE PLANTA 2 -->
+      <div class="col-md-4 mb-4 tarjeta-planta">
+        <div class="card h-100 shadow-sm">
+          <img src="img/suegra.jpg" class="card-img-top" alt="Asiento de Suegra">
+          <div class="card-body text-center">
+            <h5 class="card-title">Asiento de Suegra</h5>
+            <p class="card-text">Cactus resistente y perfecto para exteriores.</p>
+            <p class="fw-bold text-success">$5.00</p>
+            <p class="small text-muted">Luz: Muy alta ☀️ | Riego: Muy bajo 💧</p>
+
+            <a href="#" class="btn btn-success w-100 btn-whatsapp"
+              data-nombre="Asiento de Suegra"
+              data-precio="$5.00">
+              Pedir por WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- TARJETA DE PLANTA 3 -->
+      <div class="col-md-4 mb-4 tarjeta-planta">
+        <div class="card h-100 shadow-sm">
+          <img src="img/hawo.jpg" class="card-img-top" alt="Haworthia">
+          <div class="card-body text-center">
+            <h5 class="card-title">Haworthia (Cebra)</h5>
+            <p class="card-text">Suculenta elegante con rayas blancas decorativas.</p>
+            <p class="fw-bold text-success">$4.00</p>
+            <p class="small text-muted">Luz: Media 🌤️ | Riego: Bajo 💧</p>
+
+            <a href="#" class="btn btn-success w-100 btn-whatsapp"
+              data-nombre="Haworthia (Cebra)"
+              data-precio="$4.00">
+              Pedir por WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- TARJETA DE PLANTA 4 -->
+      <div class="col-md-4 mb-4 tarjeta-planta">
+        <div class="card h-100 shadow-sm">
+          <img src="img/agavoides1.png" class="card-img-top" alt="Agavoides">
+          <div class="card-body text-center">
+            <h5 class="card-title">Echeveria Agavoides</h5>
+            <p class="card-text">Echeveria agavoides, híbrido de la casa.</p>
+            <p class="fw-bold text-success">$5.00</p>
+            <p class="small text-muted">Luz: Sol directo ☀️ | Riego: Cuando el sustrato esté seco 💧</p>
+
+            <a href="#" class="btn btn-success w-100 btn-whatsapp"
+              data-nombre="Echeveria Agavoides"
+              data-precio="$5.00">
+              Pedir por WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- TARJETA DE PLANTA 5 -->
+      <div class="col-md-4 mb-4 tarjeta-planta">
+        <div class="card h-100 shadow-sm">
+          <img src="img/cante.png" class="card-img-top" alt="Cante">
+          <div class="card-body text-center">
+            <h5 class="card-title">Echeveria Cante</h5>
+            <p class="card-text">Echeveria de origen mexicano, muy pruionosa.</p>
+            <p class="fw-bold text-success">$15.00</p>
+            <p class="small text-muted">Luz: Sol directo ☀️ | Riego: Cuando el sustrato esté seco 💧</p>
+
+            <a href="#" class="btn btn-success w-100 btn-whatsapp"
+              data-nombre="Echeveria Cante"
+              data-precio="$15.00">
+              Pedir por WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- TARJETA DE PLANTA 6 -->
+      <div class="col-md-4 mb-4 tarjeta-planta">
+        <div class="card h-100 shadow-sm">
+          <img src="img/chi.png" class="card-img-top" alt="Chihuahuahensis">
+          <div class="card-body text-center">
+            <h5 class="card-title">Echeveria Chihuahuahensis</h5>
+            <p class="card-text">Echeveria de tamaño mediano, pruinosa y con mucrones rojos.</p>
+            <p class="fw-bold text-success">$4.00</p>
+            <p class="small text-muted">Luz: Sol directo ☀️ | Riego: Cuando el sustrato esté seco 💧</p>
+
+            <a href="#" class="btn btn-success w-100 btn-whatsapp"
+              data-nombre="Echeveria Chihuahuahensis"
+              data-precio="$4.00">
+              Pedir por WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- TARJETA DE PLANTA 7 -->
+      <div class="col-md-4 mb-4 tarjeta-planta">
+        <div class="card h-100 shadow-sm">
+          <img src="img/cream.png" class="card-img-top" alt="CreamPuff">
+          <div class="card-body text-center">
+            <h5 class="card-title">Echeveria Cream CreamPuff</h5>
+            <p class="card-text">Echeveria de tamaño mediano, hojas gorditas y de roseta compacta.</p>
+            <p class="fw-bold text-success">$6.00</p>
+            <p class="small text-muted">Luz: Sol directo ☀️ | Riego: Cuando el sustrato esté seco completamente seco 💧</p>
+
+            <a href="#" class="btn btn-success w-100 btn-whatsapp"
+              data-nombre="Echeveria Cream CreamPuff"
+              data-precio="$6.00">
+              Pedir por WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- TARJETA DE PLANTA 8 -->
+      <div class="col-md-4 mb-4 tarjeta-planta">
+        <div class="card h-100 shadow-sm">
+          <img src="img/cubic.png" class="card-img-top" alt="CubicFrost">
+          <div class="card-body text-center">
+            <h5 class="card-title">Echeveria Cubic CubicFrost</h5>
+            <p class="card-text">Echeveria de tamaño mediano, hojas gorditas y de roseta compacta, muy prolífica.</p>
+            <p class="fw-bold text-success">$3.50</p>
+            <p class="small text-muted">Luz: Sol directo ☀️ | Riego: Cuando el sustrato esté seco completamente seco 💧</p>
+
+            <a href="#" class="btn btn-success w-100 btn-whatsapp"
+              data-nombre="Echeveria Cubic CubicFrost"
+              data-precio="$3.50">
+              Pedir por WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- TARJETA DE PLANTA 9 -->
+      <div class="col-md-4 mb-4 tarjeta-planta">
+        <div class="card h-100 shadow-sm">
+          <img src="img/cupeno.png" class="card-img-top" alt="Cupeno">
+          <div class="card-body text-center">
+            <h5 class="card-title">Echeveria Cupeno</h5>
+            <p class="card-text">Echeveria de tamaño grande, hojas rulosas y de roseta ancha.</p>
+            <p class="fw-bold text-success">$10.00</p>
+            <p class="small text-muted">Luz: Sol directo ☀️ | Riego: Cuando el sustrato esté seco completamente seco 💧</p>
+
+            <a href="#" class="btn btn-success w-100 btn-whatsapp"
+              data-nombre="Echeveria Cupeno"
+              data-precio="$10.00">
+              Pedir por WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- TARJETA DE PLANTA 10 -->
+      <div class="col-md-4 mb-4 tarjeta-planta">
+        <div class="card h-100 shadow-sm">
+          <img src="img/pulina.png" class="card-img-top" alt="Pulina">
+          <div class="card-body text-center">
+            <h5 class="card-title">Echeveria Pulina</h5>
+            <p class="card-text">Echeveria de tamaño mediano, hojas gorditas con bordes rojos. con tricomas y de roseta compacta.</p>
+            <p class="fw-bold text-success">$8.50</p>
+            <p class="small text-muted">Luz: Sol directo ☀️ | Riego: Cuando el sustrato esté seco completamente seco 💧</p>
+
+            <a href="#" class="btn btn-success w-100 btn-whatsapp"
+              data-nombre="Echeveria Pulina"
+              data-precio="$8.50">
+              Pedir por WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- TARJETA DE PLANTA 11 -->
+      <div class="col-md-4 mb-4 tarjeta-planta">
+        <div class="card h-100 shadow-sm">
+          <img src="img/ilalo.png" class="card-img-top" alt="Ilalo">
+          <div class="card-body text-center">
+            <h5 class="card-title">Graptoveria Ilaló</h5>
+
+            <p class="card-text">
+              Graptoveria híbrida de la casa! cruza entre Graptopetalum Amethystinum y Echeveria Agavoides.
+            </p>
+
+            <p class="fw-bold text-success">$7.50</p>
+            <p class="small text-muted">Luz: Sol directo ☀️ | Riego: Cuando el sustrato esté seco completamente seco 💧</p>
+
+            <a href="#" class="btn btn-success w-100 btn-whatsapp"
+              data-nombre="Graptoveria Ilaló"
+              data-precio="$7.50">
+              Pedir por WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- TARJETA DE PLANTA 12 -->
+      <div class="col-md-4 mb-4 tarjeta-planta">
+        <div class="card h-100 shadow-sm">
+          <img src="img/lesliei.png" class="card-img-top" alt="Lesliei">
+          <div class="card-body text-center">
+            <h5 class="card-title">Lithop Lesliei</h5>
+            <p class="card-text">También conocida como piedras vivas, esta suculenta es originaria de sudáfrica</p>
+            <p class="fw-bold text-success">$7.50</p>
+            <p class="small text-muted">Luz: Sol directo ☀️ | Riego: únicamente cuando la sucuelenta se arrugue 💧</p>
+
+            <a href="#" class="btn btn-success w-100 btn-whatsapp"
+              data-nombre="Lithop Lesliei"
+              data-precio="$7.50">
+              Pedir por WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- TARJETA DE PLANTA 13 -->
+      <div class="col-md-4 mb-4 tarjeta-planta">
+        <div class="card h-100 shadow-sm">
+          <img src="img/salicola.png" class="card-img-top" alt="Salicola">
+          <div class="card-body text-center">
+            <h5 class="card-title">Lithop Salicola</h5>
+            <p class="card-text">También conocida como piedras vivas, de color vino, esta suculenta es originaria de sudáfrica</p>
+            <p class="fw-bold text-success">$7.50</p>
+            <p class="small text-muted">Luz: Sol directo ☀️ | Riego: únicamente cuando la sucuelenta se arrugue 💧</p>
+
+            <a href="#" class="btn btn-success w-100 btn-whatsapp"
+              data-nombre="Lithop Salicola"
+              data-precio="$7.50">
+              Pedir por WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- TARJETA DE PLANTA 14 -->
+      <div class="col-md-4 mb-4 tarjeta-planta">
+        <div class="card h-100 shadow-sm">
+          <img src="img/madiva.png" class="card-img-top" alt="Madiva">
+          <div class="card-body text-center">
+            <h5 class="card-title">Echeveria Madiva</h5>
+            <p class="card-text">Echeveria de tamaño mediano, pruinosa</p>
+            <p class="fw-bold text-success">$3.50</p>
+            <p class="small text-muted">Luz: Sol directo ☀️ | Riego: únicamente cuando el sustrato esté completamente seco 💧</p>
+
+            <a href="#" class="btn btn-success w-100 btn-whatsapp"
+              data-nombre="Echeveria Madiva"
+              data-precio="$3.50">
+              Pedir por WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- TARJETA DE PLANTA 15 -->
+      <div class="col-md-4 mb-4 tarjeta-planta">
+        <div class="card h-100 shadow-sm">
+          <img src="img/rain.png" class="card-img-top" alt="Raindrops">
+          <div class="card-body text-center">
+            <h5 class="card-title">Echeveria Raindrops</h5>
+            <p class="card-text">Echeveria de tamaño mediano, pruinosa con carúnculas</p>
+            <p class="fw-bold text-success">$3.50</p>
+            <p class="small text-muted">Luz: Sol directo ☀️ | Riego: únicamente cuando el sustrato esté completamente seco 💧</p>
+
+            <a href="#" class="btn btn-success w-100 btn-whatsapp"
+              data-nombre="Echeveria Raindrops"
+              data-precio="$3.50">
+              Pedir por WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- TARJETA DE PLANTA 16 -->
+      <div class="col-md-4 mb-4 tarjeta-planta">
+        <div class="card h-100 shadow-sm">
+          <img src="img/romeo.png" class="card-img-top" alt="Romeo">
+          <div class="card-body text-center">
+            <h5 class="card-title">Echeveria Agavoides Romeo Rubín</h5>
+            <p class="card-text">Echeveria de tamaño mediano, de color vino</p>
+            <p class="fw-bold text-success">$6.50</p>
+            <p class="small text-muted">Luz: Sol directo ☀️ | Riego: únicamente cuando el sustrato esté completamente seco 💧</p>
+
+            <a href="#" class="btn btn-success w-100 btn-whatsapp"
+              data-nombre="Echeveria Agavoides Romeo Rubín"
+              data-precio="$6.50">
+              Pedir por WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- TARJETA DE PLANTA 17 -->
+      <div class="col-md-4 mb-4 tarjeta-planta">
+        <div class="card h-100 shadow-sm">
+          <img src="img/sedum1.png" class="card-img-top" alt="Sedum">
+          <div class="card-body text-center">
+            <h5 class="card-title">Sedum Rubrotinctum Aurora</h5>
+            <p class="card-text">Sedum variegado de varias tonalidades</p>
+            <p class="fw-bold text-success">$1.50</p>
+            <p class="small text-muted">Luz: Sol directo ☀️ | Riego: únicamente cuando el sustrato esté completamente seco 💧</p>
+
+            <a href="#" class="btn btn-success w-100 btn-whatsapp"
+              data-nombre="Sedum Rubrotinctum Aurora"
+              data-precio="$1.50">
+              Pedir por WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- TARJETA DE PLANTA 18 -->
+      <div class="col-md-4 mb-4 tarjeta-planta">
+        <div class="card h-100 shadow-sm">
+          <img src="img/sedum.png" class="card-img-top" alt="SedumTokyo">
+          <div class="card-body text-center">
+            <h5 class="card-title">Sedum Tokyo</h5>
+            <p class="card-text">Sedum variegado</p>
+            <p class="fw-bold text-success">$1</p>
+            <p class="small text-muted">Luz: Sol directo ☀️ | Riego: únicamente cuando el sustrato esté completamente seco 💧</p>
+
+            <a href="#" class="btn btn-success w-100 btn-whatsapp"
+              data-nombre="Sedum Tokyo"
+              data-precio="$1.00">
+              Pedir por WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- MENSAJE QUE APARECE SI EL BUSCADOR NO ENCUENTRA RESULTADOS -->
+    <div id="sin-resultados" class="text-center mt-5 d-none">
+      <!-- d-none significa que está oculto hasta que JavaScript lo muestre -->
+      <i class="bi bi-emoji-frown fs-1 text-muted"></i>
+      <p class="text-muted mt-2">No encontramos plantas con ese nombre en Ilaló Suculentas...</p>
+    </div>
+
+  </section>
+
+  <!-- FOOTER / PIE DE PÁGINA -->
+  <footer class="bg-dark text-white pt-5 pb-4">
+    <div class="container text-center text-md-start">
+      <div class="row">
+
+        <!-- Sección de descripción -->
+        <div class="col-md-4 mx-auto mt-3">
+          <h5 class="text-uppercase mb-4 fw-bold text-success">Ilaló Suculentas</h5>
+          <p>Llevando un pedacito de naturaleza a tu hogar con suculentas saludables.</p>
+        </div>
+
+        <!-- Sección de enlaces -->
+        <div class="col-md-4 mx-auto mt-3">
+          <h5 class="text-uppercase mb-4 fw-bold text-success">Explora</h5>
+          <p><a href="catalogo.html" class="text-white text-decoration-none">Catálogo</a></p>
+          <p><a href="cuidados.html" class="text-white text-decoration-none">Cuidados</a></p>
+          <p><a href="contacto.html" class="text-white text-decoration-none">Contacto</a></p>
+        </div>
+
+        <!-- Sección de ubicación -->
+        <div class="col-md-4 mx-auto mt-3">
+          <h5 class="text-uppercase mb-4 fw-bold text-success">Ubicación</h5>
+          <p>📍 La Merced- Quito, Ecuador</p>
+        </div>
+
+      </div>
+
+      <hr class="mb-4">
+
+      <!-- Derechos reservados -->
+      <div class="text-center">
+        <p>© 2026 Reservados por <strong class="text-success">Alex Vilatuña</strong></p>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS: necesario para navbar colapsable y componentes interactivos -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Archivo JavaScript del proyecto (buscador + WhatsApp) -->
+  <script src="script.js"></script>
+
+</body>
+
+</html>

@@ -1,168 +1,215 @@
 <!doctype html>
-<html lang="en">
-  <head>
-    <!-- en el head va todo lo importante que no es 
-    visible para el usuario -->
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Ilaló Suculentas</title>
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
- <!-- código para efecto en la imagen del logo anclado a estilos.css --> 
-<link rel="stylesheet" href="estilos.css">
-<!-- cierre del codigo del efecto del logo -->
+<html lang="es">
+
+<head>
+  <!-- CONFIGURACIÓN GENERAL -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ilaló Suculentas - Catálogo de suculentas y cactus, tips de cuidado y contacto directo.">
+  <!--! título de la página -->
+  <title>Ilaló Suculentas</title>
+
+  <!--! logo de la página -->
+  <link rel="icon" href="img/logoSucu.png" type="image/png">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="estilos.css">
+<!--! tipografía de google fonts-->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
 </head>
-  <body>  <!-- parte del código donde va todo lo visible para el usuario -->
+<body>
 
-      <!-- código para la creación de la navbar envuelto en la etiqueta <header> -->
-   <header class="sticky-top shadow-sm">
-      <nav class="navbar navbar-expand-lg navbar-dark mi-nav-personalizada">
-  <div class="container-fluid">
-<!-- código para poner una imagen como logo -->
-    <a class="navbar-brand d-flex align-items-center" href="#">
-      <!-- código de la etiqueta img -->
-  <img src="img/logoSucu.png" alt="Logo" width="30" height="30" class="d-inline-block align-text-top me-2">
-  Suculentas y Cactus
-</a><!-- cierre del codigo del logo -->
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse" id="navbarNav">
-     
-      <!-- código para etiqueta <ul> para la creación de una lista en la navbar -->
-      <ul class="navbar-nav">
-        <li class="nav-item">
-        <!-- etiqueta <a> su función principal es crear hipervínculos o enlaces. 
-         Es lo que permite que el usuario salte de un lugar a otro con un clic -->
-          <a class="nav-link" href="#catalogo">Catálogo</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="#">Tips de cuidado</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="#contacto">Contacto</a>
-        </li>
-      </ul>
-<!-- cierre código para etiqueta <ul> para la creación de una lista en la navbar -->
+  <!--! ========================== NAVBAR==========================  -->
+ 
+  <header class="sticky-top shadow-sm">
+    <nav class="navbar navbar-expand-lg navbar-dark mi-nav-personalizada">
+      <div class="container-fluid">
+        <!-- ? LOGO + NOMBRE -->
+        <a class="navbar-brand d-flex align-items-center" href="index.html">
+          <img src="img/logoSucu.png" alt="Logo Ilaló Suculentas" width="30" height="30"
+            class="d-inline-block align-text-top me-2">
+          Ilaló Suculentas
+        </a>
+        <!--? BOTÓN HAMBURGUESA (móvil) -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <!--? LINKS a los diferentes html -->
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
 
-    </div>
-  </div>
-</nav>  <!-- cierre de la navbar -->
-</header> <!-- cierre del header -->
+            <li class="nav-item">
+              <a class="nav-link active" href="index.html">Inicio</a>
+            </li>
 
+            <li class="nav-item">
+              <a class="nav-link" href="catalogo.html">Catálogo</a>
+            </li>
 
-    <!-- contenedor para centrar el contenido y darle márgenes automáticos -->
-   
-    </div> <!-- cierre del contenedor -->
-  
-<!-- Código para el mensaje de bienvenida a la página, asiendo uso de la etiqueta <section> -->
-<section id="inicio" class="p-5 mb-4 bg-light rounded-3 jumbotron-suculenta">
-  <div class="container-fluid py-5 text-center">
+            <li class="nav-item">
+              <a class="nav-link" href="cuidados.html">Cuidados</a>
+            </li>
 
-    <!-- código para la etiqueta <h1> para la jeraquía y orden de la página -->
-    <h1 class="display-5 fw-bold">Naturaleza en tu Hogar</h1>
-<!-- cierre del código para la etiqueta <h1> para la jeraquía y orden de la página -->
+            <li class="nav-item">
+              <a class="nav-link" href="nosotros.html">Nosotros</a>
+            </li>
 
-    <!-- código para crear párrafos usando la etiqueta <p> -->
-    <p class="col-md-8 fs-4 mx-auto">
-      "Las suculentas son pequeñas obras de arte que nos enseñan a ser pacientes y fuertes."
-    </p>
-    <!-- cierre del código para crear párrafos usando la etiqueta <p> -->
-    <button class="btn btn-success btn-lg" type="button">Ver Catálogo</button>
-  </div>
-</section><!--cierre del código para el mensaje de bienvenida a la página -->
+            <li class="nav-item">
+              <a class="nav-link" href="contacto.html">Contacto</a>
+            </li>
 
-<!--código para la sección "nuestras favoritas" usando la etiqueta <section> -->
-<section id="catalogo" class="container my-5">
-    <h2 class="text-center mb-4">Nuestras Favoritas</h2>
-    
-    <div class="row"><!--código para echeveria elegans -->
-        <div class="col-md-4 mb-4">
-            <div class="card h-100 shadow-sm">
-                <img src="img/elegans.jpg" class="card-img-top" alt="Suculenta Echeveria">
-                <div class="card-body text-center">
-                    <h5 class="card-title">Echeveria Elegans</h5>
-                    <p class="card-text">Perfecta para exteriores con mucha luz. Sus hojas parecen rosas de piedra.</p>
-                    <a href="#" class="btn btn-outline-success">Saber más</a>
-                </div>
-            </div>
-        </div><!--cierre de codigo de echeveria elegans -->
-
-        <div class="col-md-4 mb-4"><!--código para la suuculenta asiento de suegra -->
-            <div class="card h-100 shadow-sm">
-                <img src="img/suegra.jpg" class="card-img-top" alt="Cactus Asiento de Suegra">
-                <div class="card-body text-center">
-                    <h5 class="card-title">Asiento de Suegra</h5>
-                    <p class="card-text">Un cactus clásico y resistente. ¡Cuidado con las espinas!</p>
-                    <a href="#" class="btn btn-outline-success">Saber más</a>
-                </div>
-            </div>
-        </div><!--cierre de código para la suuculenta asiento de suegra -->
-
-        <div class="col-md-4 mb-4"><!--código para haworthia -->
-            <div class="card h-100 shadow-sm">
-                <img src="img/hawo.jpg" class="card-img-top" alt="Planta Cebra">
-                <div class="card-body text-center">
-                    <h5 class="card-title">Haworthia (Cebra)</h5>
-                    <p class="card-text">Muy fácil de cuidar y con un diseño de rayas blancas increíble.</p>
-                    <a href="#" class="btn btn-outline-success">Saber más</a>
-                </div>
-            </div>
-        </div><!--cierre de código para haworthia -->
-    </div>
-
-</section>
-<!--cierre del código para la sección "nuestras favoritas" usando la etiqueta <section>-->
-
-<!--código para la sección de contactos, haciendo uso de la etiqueta <a> y <section> -->
-<section id="contacto" class="container my-5 py-5 border-top text-center">
-  <h2 class="mb-4">¿Quieres más información?</h2>
-  <p class="lead mb-4">Síguenos en nuestras redes o escríbenos directamente. ¡Estaremos encantados de ayudarte!</p>
-  
-  <a href="https://wa.me/593979084293" target="_blank" class="btn btn-success btn-lg px-4 me-2">
-    WhatsApp
-  </a>
-  <a href="https://www.instagram.com/90david73/" target="_blank" class="btn btn-outline-danger btn-lg px-4">
-    Instagram
-  </a>
-</section>
-<!--cierre del código para la sección de contactos con la etiqueta <a> y <section> -->
-
-
-<!--creación del código para el footer o pie de página -->
-<footer class="bg-dark text-white pt-5 pb-4">
-    <div class="container text-center text-md-start">
-        <div class="row text-center text-md-start">
-            
-            <div class="col-md-3 col-lg-3 col-xl-3 mx-auto mt-3">
-                <h5 class="text-uppercase mb-4 font-weight-bold text-success">Suculentas y Cactus</h5>
-                <p>Llevando un pedacito de naturaleza a tu hogar con los mejores cuidados y las plantas más hermosas.</p>
-            </div>
-
-            <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mt-3">
-                <h5 class="text-uppercase mb-4 font-weight-bold text-success">Explora</h5>
-                <p><a href="#" class="text-white" style="text-decoration: none;">Catálogo</a></p>
-                <p><a href="#contacto" class="text-white" style="text-decoration: none;">Contacto</a></p>
-            </div>
-
-            <hr class="mb-4">
-            <div class="row align-items-center">
-                <div class="col-md-7 col-lg-8">
-                    <p>© 2026 Todos los derechos reservados por: 
-                        <a href="#" style="text-decoration: none;">
-                            <strong class="text-success">Alex Vilatuña</strong>
-                        </a>
-                    </p>
-                </div>
-            </div>
-
+          </ul>
         </div>
-    </div>
-</footer>
-<!--cierre del código del footer o pie de página -->
 
+      </div>
+    </nav>
+  </header>
 
-
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  <!--!============================= SECCIÓN BIENVENIDA =============================-->
   
-    </body>
+  <section class="p-5 mb-4 bg-light rounded-3 jumbotron-suculenta">
+    <div class="container-fluid py-5 text-center">
+
+      <h1 class="display-5 fw-bold">Naturaleza en tu Hogar</h1>
+
+      <p class="col-md-8 fs-4 mx-auto">
+        "Las suculentas son pequeñas obras de arte que nos enseñan a ser pacientes y fuertes."
+      </p>
+
+      <a href="catalogo.html" class="btn btn-success btn-lg">Ver Catálogo</a>
+    </div>
+  </section>
+
+  <!-- ! =============================SECCIÓN Carrusel============================= -->
+ 
+<section class="container my-5">
+  <h2 class="text-center mb-4">Nuestras Favoritas 🌵</h2>
+
+  <div id="carouselSuculentas" class="carousel slide carousel-fade shadow-lg rounded" data-bs-ride="carousel">
+    
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#carouselSuculentas" data-bs-slide-to="0" class="active"></button>
+      <button type="button" data-bs-target="#carouselSuculentas" data-bs-slide-to="1"></button>
+      <button type="button" data-bs-target="#carouselSuculentas" data-bs-slide-to="2"></button>
+    </div>
+
+    <div class="carousel-inner">
+      <!-- ! ====================enlazamos las plantas que aparecen en el carrusel================== -->
+      <div class="carousel-item active" data-bs-interval="3000">
+        <img src="img/elegans.jpg" class="d-block w-100 carrusel-img" alt="Echeveria Elegans">
+        <div class="carousel-caption d-none d-md-block fondo-caption">
+          <h5>Echeveria Elegans</h5>
+          <p>La reina del jardín, perfecta y resistente.</p>
+        </div>
+      </div>
+
+      <div class="carousel-item" data-bs-interval="3000">
+        <img src="img/suegra.jpg" class="d-block w-100 carrusel-img" alt="Asiento de Suegra">
+        <div class="carousel-caption d-none d-md-block fondo-caption">
+          <h5>Asiento de Suegra</h5>
+          <p>Un clásico que no puede faltar en tu colección.</p>
+        </div>
+      </div>
+
+      <div class="carousel-item" data-bs-interval="3000">
+        <img src="img/cante.png" class="d-block w-100 carrusel-img" alt="Echeveria Cante">
+        <div class="carousel-caption d-none d-md-block fondo-caption">
+          <h5>Echeveria Cante</h5>
+          <p>Nuestra joya premium, elegancia pura.</p>
+        </div>
+      </div>
+
+    </div>
+<!-- ! ============================botones atrás y siguiente para el carrusel=========================== -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselSuculentas" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Anterior</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselSuculentas" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Siguiente</span>
+    </button>
+  </div>
+</section>
+<!-- ! ============================= pequeña secciónpara tips rápidos============================= -->
+  <section class="container mt-5 py-4 border-top text-center">
+    <h2 class="mb-3">Tips Rápidos de Cuidado 🌱</h2>
+    <p class="lead col-md-8 mx-auto mb-3">
+      La regla de oro: riega solo cuando la tierra esté completamente seca.
+      Dale buena luz y usa macetas con drenaje.
+    </p>
+    <a href="cuidados.html" class="btn btn-success">Ver guía completa</a>
+  </section>
+<!-- ! ===================breve sección con enlace a las diferentes redes sociales============== -->
+  <section class="container py-4 text-center">
+    <h2 class="mb-3">¿Quieres una suculenta hoy?</h2>
+    <p class="lead mb-4">Escríbenos directamente por WhatsApp y te ayudamos a elegir.</p>
+
+    <div class="d-flex justify-content-center gap-2">
+      <a href="https://wa.me/593979084293" target="_blank" class="btn btn-success btn-lg px-4">
+        WhatsApp
+      </a>
+      <a href="https://www.instagram.com/90david73/" target="_blank" class="btn btn-outline-danger btn-lg px-4">
+        Instagram
+      </a>
+    </div>
+  </section>
+
+  <!--! BOTÓN FLOTANTE WHATSAPP que aparce en las diferentes páginas -->
+  <a href="https://wa.me/593979084293" target="_blank"
+    class="btn btn-success position-fixed bottom-0 end-0 m-4 shadow-lg rounded-circle p-3">
+    💬
+  </a>
+
+  <!--! ========================= FOOTER =========================-->
+  <!--! ========================= mismo que se repite en el resto de HTML =========================-->
+  <footer class="bg-dark text-white pt-5 pb-4">
+    <div class="container text-center text-md-start">
+      <div class="row">
+
+        <div class="col-md-4 mx-auto mt-3">
+          <h5 class="text-uppercase mb-4 fw-bold text-success">Ilaló Suculentas</h5>
+          <p>
+            Llevando un pedacito de naturaleza a tu hogar con suculentas y cactus saludables.
+          </p>
+        </div>
+
+        <div class="col-md-4 mx-auto mt-3">
+          <h5 class="text-uppercase mb-4 fw-bold text-success">Explora</h5>
+          <p><a href="catalogo.html" class="text-white text-decoration-none">Catálogo</a></p>
+          <p><a href="cuidados.html" class="text-white text-decoration-none">Cuidados</a></p>
+          <p><a href="contacto.html" class="text-white text-decoration-none">Contacto</a></p>
+        </div>
+
+        <div class="col-md-4 mx-auto mt-3">
+          <h5 class="text-uppercase mb-4 fw-bold text-success">Ubicación</h5>
+          <p>📍 La Merced - Quito, Ecuador</p>
+          <p>🕒 Lunes a Sábado: 09:00 - 18:00</p>
+        </div>
+
+      </div>
+
+      <hr class="mb-4">
+
+      <div class="row">
+        <div class="col text-center">
+          <p class="mb-0">
+            © 2026 Todos los derechos reservados por <strong class="text-success">Alex Vilatuña</strong>
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- ! archivo de BOOTSTRAP JavaScript que permite la funcionalidad del carrusel y otros componentes -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- ! conexión con el archivo de Java Script -->
+  <script src="./main.js"></script>
+
+</body>
+
 </html>
